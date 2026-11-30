@@ -8,7 +8,7 @@ on Windows, Linux and HiveOS.
 </p>
 
 <p align="center">
-<b><a href="https://github.com/hetzi-miner/hetzi-miner/releases/tag/v0.2.0">Latest: v0.2.0</a></b> (2026-11-14) ·
+<b><a href="https://github.com/hetzi-miner/hetzi-miner/releases/tag/v0.3.0">Latest: v0.3.0</a></b> (2026-11-30) ·
 <a href="https://www.hetzi-miner.com">Website</a> ·
 <a href="https://github.com/hetzi-miner/hetzi-miner/releases">All releases</a> ·
 <a href="CHANGELOG.md">Changelog</a>
@@ -18,14 +18,14 @@ on Windows, Linux and HiveOS.
 
 | Platform | File | SHA256 |
 |---|---|---|
-| Windows | [hetzi-miner-0.2.0-win64.zip](https://github.com/hetzi-miner/hetzi-miner/releases/download/v0.2.0/hetzi-miner-0.2.0-win64.zip) ([mirror](https://www.hetzi-miner.com/download/v0.2.0/hetzi-miner-0.2.0-win64.zip)) | `2ad4e768fa15a860c851b441149fce0823ad1308f2caf86be7b5f11ce3079a0e` |
-| Linux | [hetzi-miner-0.2.0-linux.tar.gz](https://github.com/hetzi-miner/hetzi-miner/releases/download/v0.2.0/hetzi-miner-0.2.0-linux.tar.gz) ([mirror](https://www.hetzi-miner.com/download/v0.2.0/hetzi-miner-0.2.0-linux.tar.gz)) | `89ff0164b686fae4a518c568386525561ef84747bd1a2f0849779b07d1b2621e` |
-| HiveOS | [hetzi-miner-0.2.0.tar.gz](https://github.com/hetzi-miner/hetzi-miner/releases/download/v0.2.0/hetzi-miner-0.2.0.tar.gz) ([mirror](https://www.hetzi-miner.com/download/v0.2.0/hetzi-miner-0.2.0.tar.gz)) | `fd07173974863bfaee434ff64a52c8211e238b95d3a399aea4ad21bb1bac63a1` |
+| Windows | [hetzi-miner-0.3.0-win64.zip](https://github.com/hetzi-miner/hetzi-miner/releases/download/v0.3.0/hetzi-miner-0.3.0-win64.zip) ([mirror](https://www.hetzi-miner.com/download/v0.3.0/hetzi-miner-0.3.0-win64.zip)) | `9efd1e16fc405a171c22b85d2c1cd4e2d9ceaa70451000807f985b522a4fa388` |
+| Linux | [hetzi-miner-0.3.0-linux.tar.gz](https://github.com/hetzi-miner/hetzi-miner/releases/download/v0.3.0/hetzi-miner-0.3.0-linux.tar.gz) ([mirror](https://www.hetzi-miner.com/download/v0.3.0/hetzi-miner-0.3.0-linux.tar.gz)) | `fed61c586d0e04552b9e86435d418732ea6f068f656d3e171d87d480100a2025` |
+| HiveOS | [hetzi-miner-0.3.0.tar.gz](https://github.com/hetzi-miner/hetzi-miner/releases/download/v0.3.0/hetzi-miner-0.3.0.tar.gz) ([mirror](https://www.hetzi-miner.com/download/v0.3.0/hetzi-miner-0.3.0.tar.gz)) | `0cb7ea9a1c881cdf87d4cacf7283a10fafa534af9d7ae55984c572f02860b72f` |
 
 The same files are on the mirror (links above) and on [the website](https://www.hetzi-miner.com/releases/).
 Check a download against `SHA256SUMS`:
 
-- Windows: `certutil -hashfile hetzi-miner-0.2.0-win64.zip SHA256`
+- Windows: `certutil -hashfile hetzi-miner-0.3.0-win64.zip SHA256`
 - Linux: `sha256sum -c SHA256SUMS --ignore-missing`
 
 ## Quick start
@@ -41,15 +41,15 @@ hetzi-miner.exe -p etc.2miners.com:11010 --tls -u 0xYOUR_WALLET.rig1
 **Linux.**
 
 ```
-tar xzf hetzi-miner-0.2.0-linux.tar.gz && cd hetzi-miner-0.2.0-linux && ./start-etc.sh
+tar xzf hetzi-miner-0.3.0-linux.tar.gz && cd hetzi-miner-0.3.0-linux && ./start-etc.sh
 ```
 
 **HiveOS.** Flight sheet → Miner: Custom.
 
 | Field | Value |
 |---|---|
-| Installation URL | `https://www.hetzi-miner.com/download/v0.2.0/hetzi-miner-0.2.0.tar.gz` |
-| Hash algorithm | `etchash` |
+| Installation URL | `https://www.hetzi-miner.com/download/v0.3.0/hetzi-miner-0.3.0.tar.gz` |
+| Hash algorithm | `etchash` (`quantus` for QTC) |
 | Wallet and worker template | `%WAL%.%WORKER_NAME%` |
 | Pool URL | `stratum+ssl://etc.2miners.com:11010` |
 

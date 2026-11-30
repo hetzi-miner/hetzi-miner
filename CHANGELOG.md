@@ -3,6 +3,14 @@
 New versions go on top. The release job takes the section of its version as the
 release notes (GitHub, website); the first line is the one-line summary.
 
+## [0.3.0]
+
+Faster Quantus, NOID support and a better auto-tune.
+
+- Quantus is about 0.7% faster than 0.2.0 on average (Pascal +0.7%, Turing +0.7%, Ampere +0.75%, Ada +1.05%, Blackwell +0.3%).
+- Added NOID support on GTX 10, GTX 16, RTX 20, RTX 30, RTX 40 and RTX 50, dev fee 1%. Pools: LuckyPool, InnovLab, Suprnova and GB Pool; the default config noid.toml uses Suprnova, InnovLab and LuckyPool.
+- Auto-tune is faster and more accurate.
+
 ## [0.2.0]
 
 Quantus (QTC) mining.
@@ -15,7 +23,7 @@ Quantus (QTC) mining.
 - Built-in QTC pools: Kryptex, HeroMiners, LuckyPool; `configs/qtc.toml` and `start-qtc.bat` / `start-qtc.sh`
 - Two-stage auto-tune
 - Robustness: restart after a crash, dead GPUs are skipped, pool and extranonce failover
-- Linux and HiveOS builds (HiveOS algorithm: qpow-poseidon2)
+- Linux and HiveOS builds (HiveOS algorithm: `quantus`)
 - Dev fee: 1% on every coin (0.5% before); the hashrate shown includes the fee, the fee hashrate is shown separately
 
 ## [0.1.0]
