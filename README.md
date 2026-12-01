@@ -30,7 +30,7 @@ Check a download against `SHA256SUMS`:
 
 ## Quick start
 
-**Windows.** Unpack the zip and run `start-etc.bat` (or `start-octa.bat`, `start-ethw.bat`, `start-qtc.bat`).
+**Windows.** Unpack the zip and run `start-etc.bat` (or `start-octa.bat`, `start-ethw.bat`, `start-qtc.bat`, `start-noid.bat`).
 On the first start the miner asks for your wallet address and saves it in `configs\etc.toml`.
 Or from the command line:
 
@@ -49,7 +49,7 @@ tar xzf hetzi-miner-0.3.0-linux.tar.gz && cd hetzi-miner-0.3.0-linux && ./start-
 | Field | Value |
 |---|---|
 | Installation URL | `https://www.hetzi-miner.com/download/v0.3.0/hetzi-miner-0.3.0.tar.gz` |
-| Hash algorithm | `etchash` (`quantus` for QTC) |
+| Hash algorithm | `etchash` (`quantus` for QTC, `noid` for NOID) |
 | Wallet and worker template | `%WAL%.%WORKER_NAME%` |
 | Pool URL | `stratum+ssl://etc.2miners.com:11010` |
 
@@ -57,7 +57,7 @@ The web dashboard with hashrate, temperatures and shares is at http://127.0.0.1:
 
 ## Configuration
 
-Each coin has its own file in `configs` (`etc.toml`, `octa.toml`, `ethw.toml`): wallet, worker,
+Each coin has its own file in `configs` (`etc.toml`, `octa.toml`, `ethw.toml`, `qtc.toml`, `noid.toml`): wallet, worker,
 pools with failover, GPUs, temperature limits, overclock, logging. Flags override the file:
 
 ```
@@ -87,7 +87,7 @@ comma-separated in `-d` order, `*` skips a GPU: `--moff 1000,*,800`.
 | `-u`, `--wallet WALLET[.WORKER]` | wallet, optionally with the worker name |
 | `-w`, `--worker NAME` | worker (rig) name |
 | `--pass PASSWORD` | pool password |
-| `-c`, `--coin COIN` | etc (default), octa, ethw, qtc |
+| `-c`, `--coin COIN` | etc (default), octa, ethw, qtc, noid |
 | `--tls` | TLS for host:port addresses |
 | `--protocol P` | auto, ethproxy, ethstratum, getwork |
 | `-d`, `--devices 0,1` | GPUs to use |
@@ -126,6 +126,7 @@ cards yet; reports in Issues are welcome.
 | OctaSpace (OCTA) | Ethash | 4 GB+ |
 | EthereumPoW (ETHW) | Ethash | 10 GB+ (8 GB in zombie mode) |
 | Quantus (QTC) | qpow-poseidon2 | no DAG |
+| NOID (Parano1d) | poseidon2b | no DAG |
 
 ## Features
 
@@ -136,6 +137,7 @@ cards yet; reports in Issues are welcome.
 - **Web dashboard, watchdog, overclock:** clocks are restored on exit.
 - **Auto-tune:** two-stage tuning picks the best launch settings for each GPU.
 - **Quantus (QTC):** hand-scheduled kernels for GTX 10xx and RTX 20/30/40/50; built-in pools Kryptex, HeroMiners, LuckyPool.
+- **NOID (Parano1d):** NOID support on GTX 10, GTX 16, RTX 20, RTX 30, RTX 40 and RTX 50; pools: LuckyPool, InnovLab, Suprnova, GB Pool.
 - **Robust:** restarts after a crash, skips dead GPUs, pool and extranonce failover.
 
 ## Dev fee
