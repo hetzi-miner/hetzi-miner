@@ -3,6 +3,13 @@
 New versions go on top. The release job takes the section of its version as the
 release notes (GitHub, website); the first line is the one-line summary.
 
+## [0.3.1]
+
+Faster Quantus on every architecture.
+
+- Quantus kernels are about 1% faster than in 0.3.0: Pascal +0.9% (GTX 1080 Ti +1.3%), Turing +1.1%, Ampere +1.2%, Ada +1.2%, Blackwell +0.8%.
+- Pascal: GTX 1080 Ti class cards get their own kernel, and every Pascal GPU times both kernels for about 15 s at start and keeps the faster one.
+
 ## [0.3.0]
 
 Faster Quantus, NOID support and a better auto-tune.

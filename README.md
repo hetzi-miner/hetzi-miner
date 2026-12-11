@@ -8,7 +8,7 @@ on Windows, Linux and HiveOS.
 </p>
 
 <p align="center">
-<b><a href="https://github.com/hetzi-miner/hetzi-miner/releases/tag/v0.3.0">Latest: v0.3.0</a></b> (2026-11-30) ·
+<b><a href="https://github.com/hetzi-miner/hetzi-miner/releases/tag/v0.3.1">Latest: v0.3.1</a></b> (2026-12-11) ·
 <a href="https://www.hetzi-miner.com">Website</a> ·
 <a href="https://github.com/hetzi-miner/hetzi-miner/releases">All releases</a> ·
 <a href="CHANGELOG.md">Changelog</a>
@@ -18,14 +18,14 @@ on Windows, Linux and HiveOS.
 
 | Platform | File | SHA256 |
 |---|---|---|
-| Windows | [hetzi-miner-0.3.0-win64.zip](https://github.com/hetzi-miner/hetzi-miner/releases/download/v0.3.0/hetzi-miner-0.3.0-win64.zip) ([mirror](https://www.hetzi-miner.com/download/v0.3.0/hetzi-miner-0.3.0-win64.zip)) | `9efd1e16fc405a171c22b85d2c1cd4e2d9ceaa70451000807f985b522a4fa388` |
-| Linux | [hetzi-miner-0.3.0-linux.tar.gz](https://github.com/hetzi-miner/hetzi-miner/releases/download/v0.3.0/hetzi-miner-0.3.0-linux.tar.gz) ([mirror](https://www.hetzi-miner.com/download/v0.3.0/hetzi-miner-0.3.0-linux.tar.gz)) | `fed61c586d0e04552b9e86435d418732ea6f068f656d3e171d87d480100a2025` |
-| HiveOS | [hetzi-miner-0.3.0.tar.gz](https://github.com/hetzi-miner/hetzi-miner/releases/download/v0.3.0/hetzi-miner-0.3.0.tar.gz) ([mirror](https://www.hetzi-miner.com/download/v0.3.0/hetzi-miner-0.3.0.tar.gz)) | `0cb7ea9a1c881cdf87d4cacf7283a10fafa534af9d7ae55984c572f02860b72f` |
+| Windows | [hetzi-miner-0.3.1-win64.zip](https://github.com/hetzi-miner/hetzi-miner/releases/download/v0.3.1/hetzi-miner-0.3.1-win64.zip) ([mirror](https://www.hetzi-miner.com/download/v0.3.1/hetzi-miner-0.3.1-win64.zip)) | `d2bbc5bcc9a43d16542f67e16c5689f9d3ad1e1706918517aa84dd15dac7ceb5` |
+| Linux | [hetzi-miner-0.3.1-linux.tar.gz](https://github.com/hetzi-miner/hetzi-miner/releases/download/v0.3.1/hetzi-miner-0.3.1-linux.tar.gz) ([mirror](https://www.hetzi-miner.com/download/v0.3.1/hetzi-miner-0.3.1-linux.tar.gz)) | `77012f9b873db3032570cfabe2b04531a9c27058bf19645ef7bfc4b1e8d61c34` |
+| HiveOS | [hetzi-miner-0.3.1.tar.gz](https://github.com/hetzi-miner/hetzi-miner/releases/download/v0.3.1/hetzi-miner-0.3.1.tar.gz) ([mirror](https://www.hetzi-miner.com/download/v0.3.1/hetzi-miner-0.3.1.tar.gz)) | `d44f5eb97b191a42f8c49dcc6be018ae377f90475c2d4da730975c1bb5769fd7` |
 
 The same files are on the mirror (links above) and on [the website](https://www.hetzi-miner.com/releases/).
 Check a download against `SHA256SUMS`:
 
-- Windows: `certutil -hashfile hetzi-miner-0.3.0-win64.zip SHA256`
+- Windows: `certutil -hashfile hetzi-miner-0.3.1-win64.zip SHA256`
 - Linux: `sha256sum -c SHA256SUMS --ignore-missing`
 
 ## Quick start
@@ -41,14 +41,14 @@ hetzi-miner.exe -p etc.2miners.com:11010 --tls -u 0xYOUR_WALLET.rig1
 **Linux.**
 
 ```
-tar xzf hetzi-miner-0.3.0-linux.tar.gz && cd hetzi-miner-0.3.0-linux && ./start-etc.sh
+tar xzf hetzi-miner-0.3.1-linux.tar.gz && cd hetzi-miner-0.3.1-linux && ./start-etc.sh
 ```
 
 **HiveOS.** Flight sheet → Miner: Custom.
 
 | Field | Value |
 |---|---|
-| Installation URL | `https://www.hetzi-miner.com/download/v0.3.0/hetzi-miner-0.3.0.tar.gz` |
+| Installation URL | `https://www.hetzi-miner.com/download/v0.3.1/hetzi-miner-0.3.1.tar.gz` |
 | Hash algorithm | `etchash` (`quantus` for QTC, `noid` for NOID) |
 | Wallet and worker template | `%WAL%.%WORKER_NAME%` |
 | Pool URL | `stratum+ssl://etc.2miners.com:11010` |
@@ -136,7 +136,7 @@ cards yet; reports in Issues are welcome.
 - **Failover and TLS:** backup pools with automatic return to the main one.
 - **Web dashboard, watchdog, overclock:** clocks are restored on exit.
 - **Auto-tune:** two-stage tuning picks the best launch settings for each GPU.
-- **Quantus (QTC):** hand-scheduled kernels for GTX 10xx and RTX 20/30/40/50; built-in pools Kryptex, HeroMiners, LuckyPool.
+- **Quantus (QTC):** hand-scheduled kernels for GTX 10xx and RTX 20/30/40/50 (GTX 1080 Ti class cards have their own); built-in pools Kryptex, HeroMiners, LuckyPool.
 - **NOID (Parano1d):** NOID support on GTX 10, GTX 16, RTX 20, RTX 30, RTX 40 and RTX 50; pools: LuckyPool, InnovLab, Suprnova, GB Pool.
 - **Robust:** restarts after a crash, skips dead GPUs, pool and extranonce failover.
 
